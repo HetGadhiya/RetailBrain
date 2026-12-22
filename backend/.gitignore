@@ -1,0 +1,39 @@
+### macOS ###
+.DS_Store
+
+### Environment Variables ###
+.env
+.env.*
+!.env.example
+
+### Local Configuration ###
+application-local.properties
+application-dev.properties
+application-secret.properties
+application-local.yml
+application-secret.yml
+
+### Security and JWT ###
+*.pem
+*.key
+*.p12
+*.jks
+
+### Logs ###
+*.log
+logs/
+
+### Database Backups ###
+*.dump
+*.backup
+
+### AI and API Credentials ###
+credentials.json
+service-account.json
+
+### Temporary Files ###
+*.tmp
+*.bak
+
+### Uploaded Documents ###
+/uploads/

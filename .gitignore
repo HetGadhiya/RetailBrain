@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# React / Vite
+node_modules/
+dist/
+dist-ssr/
+
+# Spring Boot
+target/
+build/
+*.class
+
+# Environment variables
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Python / ML
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
