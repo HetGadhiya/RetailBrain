@@ -1,0 +1,444 @@
+.rb {
+  display: flex;
+  min-height: 100svh;
+  background: #f4f6fb;
+  color: #13254a;
+  font-size: 14px;
+}
+.rb :is(a, button) {
+  color: #244bbe;
+  background: none;
+  text-decoration: none;
+  border: 0;
+  font-weight: 600;
+}
+.rb :is(a, button):hover {
+  color: #102570;
+  text-decoration: underline;
+}
+.rb svg:not(.brand svg) {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.rb .rail {
+  width: 225px;
+  flex: none;
+  background: #102657;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 16px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+.rb .brand {
+  margin-left: 8px;
+  font-size: 22px;
+}
+.rb .rail-label {
+  margin: 46px 12px 12px;
+  color: #9cb3e0;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  font-size: 10px;
+}
+.rb nav a,
+.rb .org,
+.rb .popover > * {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 13px;
+  border-radius: 9px;
+}
+.rb nav a {
+  color: #dbe4fa;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+.rb nav a:hover,
+.rb .popover > *:hover {
+  background: #ffffff15;
+  text-decoration: none;
+}
+.rb nav .active,
+.rb nav .active:hover {
+  background: #315ede;
+  color: white;
+}
+.rb .org {
+  margin-top: auto;
+  border-top: 1px solid #ffffff26;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.rb small {
+  text-align: left;
+  margin: 2px 0 0;
+  color: #64718a;
+  font-size: 12px;
+  font-weight: 400;
+}
+.rb .org small {
+  color: #afc2e6;
+}
+.rb .work {
+  flex: 1;
+  min-width: 0;
+}
+.rb .top,
+.rb .row,
+.rb .heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.rb .top {
+  background: white;
+  border-bottom: 1px solid #e3e8f0;
+  padding: 16px 4%;
+}
+.rb .top > div,
+.rb summary,
+.rb .person,
+.rb .refresh,
+.rb .filters,
+.rb .search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.rb summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.rb summary::-webkit-details-marker {
+  display: none;
+}
+.rb details {
+  position: relative;
+}
+.rb .popover {
+  position: absolute;
+  background: white;
+  box-shadow: 0 8px 30px #17327222;
+  padding: 6px;
+  right: 0;
+  top: 43px;
+  border-radius: 12px;
+  z-index: 2;
+  min-width: 175px;
+}
+.rb .popover > * {
+  font-size: 14px;
+  width: 100%;
+  color: #152346;
+}
+.rb .popover > *:hover {
+  background: #f1f5ff;
+}
+.rb .avatar,
+.rb .card i {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #e6edff;
+  color: #2149bd;
+  font-size: 13px;
+}
+.rb main {
+  width: 92%;
+  margin: 30px auto;
+  max-width: 1350px;
+}
+.rb h1 {
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+.rb h2 {
+  font-size: 18px;
+  margin: 0;
+  letter-spacing: -0.4px;
+}
+.rb p {
+  color: #5d6e88;
+  margin: 8px 0 0;
+}
+.rb .refresh,
+.rb .panel {
+  background: white;
+  border: 1px solid #e0e6f0;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 2px 3px #18376e04;
+  min-width: 0;
+}
+.rb .refresh {
+  border-radius: 9px;
+  color: #293e68;
+  padding: 10px 15px;
+}
+.rb .cards,
+.rb .split {
+  display: grid;
+  gap: 17px;
+  margin: 22px 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.rb .card {
+  color: #51617e;
+  font-weight: 500;
+}
+.rb .card:hover {
+  border-color: #6584e0;
+  text-decoration: none;
+}
+.rb .card i {
+  border-radius: 10px;
+  margin-bottom: 13px;
+}
+.rb .card:nth-child(2) i {
+  background: #eee9ff;
+  color: #6b4ec9;
+}
+.rb .card:nth-child(3) i,
+.rb .on {
+  background: #ddf7ef;
+  color: #096c54;
+}
+.rb .card:nth-child(4) i,
+.rb .off {
+  background: #fff0df;
+  color: #97550a;
+}
+.rb .card > svg {
+  float: right;
+  color: #798cac;
+  margin-top: -42px;
+}
+.rb strong {
+  display: block;
+  font-size: 31px;
+  line-height: 1.25;
+  color: #14284e;
+  letter-spacing: -1px;
+}
+.rb .split {
+  grid-template-columns: 1.7fr 1fr;
+}
+.rb .legend {
+  display: flex;
+  gap: 16px;
+  color: #536380;
+  font-size: 13px;
+  margin-top: 16px;
+}
+.rb .legend span:before {
+  content: "";
+  display: inline-block;
+  border-radius: 50%;
+  width: 9px;
+  height: 9px;
+  background: #224fc6;
+  margin-right: 7px;
+}
+.rb .legend span + span:before,
+.rb .track div + div {
+  background: #f7b664;
+}
+.rb .bars {
+  max-height: 182px;
+  overflow: auto;
+}
+.rb .bars a {
+  display: block;
+  margin-top: 21px;
+  color: #233656;
+}
+.rb .track {
+  height: 11px;
+  display: flex;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #f1f4fa;
+  margin-top: 9px;
+}
+.rb .track div {
+  background: #224fc6;
+}
+.rb .ring {
+  height: 145px;
+  width: 145px;
+  margin: 17px auto;
+  padding: 17px;
+  border-radius: 50%;
+}
+.rb .ring div {
+  display: grid;
+  align-content: center;
+  font-size: 12px;
+  text-align: center;
+  color: #62718d;
+  border-radius: 50%;
+  height: 100%;
+  background: white;
+}
+.rb .roles {
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.rb .roles span + span:before {
+  background: #39b6a1;
+}
+.rb .scroll {
+  overflow: auto;
+}
+.rb table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  white-space: nowrap;
+  margin-top: 20px;
+}
+.rb td,
+.rb th {
+  padding: 13px;
+  border-bottom: 1px solid #edf0f7;
+}
+.rb th {
+  background: #f6f8fc;
+  color: #62718d;
+  font-size: 12px;
+}
+.rb .person {
+  font-weight: 600;
+}
+.rb .on,
+.rb .off {
+  padding: 5px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 20px;
+}
+.rb .empty {
+  text-align: center;
+  padding: 28px 10px;
+}
+.rb .filters {
+  flex-wrap: wrap;
+}
+.rb .search,
+.rb select {
+  border-radius: 8px;
+  border: 1px solid #d8e0ef;
+  background: white;
+  padding: 10px;
+  color: #415272;
+  max-width: 100%;
+  font-size: 14px;
+}
+.rb .search {
+  flex: 1;
+  min-width: min(215px, 100%);
+  max-width: 380px;
+}
+.rb input {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+.rb dl {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1100px) {
+  .rb .rail {
+    width: 185px;
+    padding: 20px 9px;
+  }
+  .rb .cards,
+  .rb .split {
+    gap: 12px;
+  }
+  .rb .panel {
+    padding: 16px;
+  }
+  .rb .brand {
+    font-size: 19px;
+  }
+}
+@media (max-width: 900px) {
+  .rb {
+    display: block;
+  }
+  .rb .rail {
+    height: auto;
+    width: auto;
+    position: static;
+    padding: 15px;
+  }
+  .rb .rail-label,
+  .rb .org {
+    display: none;
+  }
+  .rb nav {
+    display: flex;
+    gap: 6px;
+    overflow: auto;
+    margin-top: 12px;
+  }
+  .rb nav a {
+    padding: 10px;
+    margin: 0;
+  }
+  .rb .top {
+    padding-block: 10px;
+  }
+  .rb main {
+    margin: 22px auto;
+  }
+  .rb .split {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 660px) {
+  .rb .split {
+    grid-template-columns: 100%;
+  }
+  .rb .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .rb nav a {
+    font-size: 12px;
+    flex: 1;
+    flex-direction: column;
+    padding: 8px 4px;
+    gap: 5px;
+  }
+  .rb .rail {
+    padding: 12px 6px;
+  }
+  .rb summary span {
+    display: none;
+  }
+  .rb h1 {
+    font-size: 24px;
+  }
+  .rb .heading p {
+    font-size: 12px;
+  }
+  .rb .refresh {
+    padding: 9px;
+  }
+  .rb .card i {
+    margin-bottom: 8px;
+  }
+  .rb main {
+    padding-bottom: 18px;
+  }
+}

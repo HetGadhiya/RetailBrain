@@ -1,17 +1,4 @@
-# Environment variables
-.env
-.env.*
-!.env.example
-
-# Vite cache
-.vite/
-
-# Testing coverage
-coverage/
-
-# Temporary files
-*.tmp
-*.bak
-
-# ESLint cache
-.eslintcache
+node_modules/
+dist/
+.env*
+.DS_Store

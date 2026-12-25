@@ -1,16 +1,17 @@
-# React + Vite
+# RetailBrain frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Open this folder in VS Code. It should contain package.json and src at the same level. Use Node 22.12+ or Node 24 and npm. In this folder run:
 
-Currently, two official plugins are available:
+    npm ci
+    npm run dev
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Stop the previous Vite server first with Control+C. Visit http://localhost:5173/login. This package is the entire frontend. Do not nest it in your previous frontend/src. Keep the old folder as a backup.
 
-## React Compiler
+Run the session-enabled RetailBrain Spring Boot backend on localhost:8080. Keep app.frontend-origin=http://localhost:5173 and all JWT keys and passwords on the backend. The username fields use the organization ID and email. Use the RetailBrain account password, separate from the database password.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- An initial POST /api/auth/refresh can return 401 when signed out.
+- A successful POST /api/auth/login is followed by GET /api/auth/me.
+- An OWNER goes to /admin and loads GET /api/admin/dashboard. A 404 there means the backend needs AdminDashboardController. The directory and profile are read-only.
+- MANAGER and CASHIER accounts go to their own profile screens.
+- POST /api/auth/logout signs out the current session. For cookie issues check the browser Network and Application panels.
+- A Vite starter page means you started another project. Verify your terminal folder using pwd and confirm src/App.jsx contains AuthProvider.
